@@ -1,5 +1,6 @@
 AddKeysToAgent yes
 
-Host github.com
+Match originalhost="github.com"
     HostName github.com
     IdentityFile ~/.ssh/github
+    IdentitiesOnly yes
